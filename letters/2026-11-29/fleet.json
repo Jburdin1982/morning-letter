@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-29",
+ "size": 10,
+ "grid": [
+  "NPATIENCED",
+  "EJWKNFHHEJ",
+  "ESSASHHLTR",
+  "NTOOLUAKBK",
+  "WMGWBDLJRD",
+  "GKGHPDKJWA",
+  "KIYEHLWCPM",
+  "TCBPOEUKEP",
+  "FHDSKGJBIE",
+  "BLUSTERYCN"
+ ],
+ "ships": [
+  {
+   "word": "BLUSTERY",
+   "hint": "Marked by strong, gusty winds",
+   "r": 9,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "DAMPEN",
+   "hint": "To make slightly wet; also, to make less strong or lively",
+   "r": 4,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "HUDDLE",
+   "hint": "To crowd close together, as for warmth or to talk",
+   "r": 2,
+   "c": 5,
+   "dir": "D"
+  },
+  {
+   "word": "PATIENCE",
+   "hint": "The ability to wait calmly without complaining",
+   "r": 0,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "SOGGY",
+   "hint": "Thoroughly soaked and heavy with water",
+   "r": 2,
+   "c": 2,
+   "dir": "D"
+  }
+ ]
+}
