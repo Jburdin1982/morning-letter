@@ -559,6 +559,34 @@
    "comic": "letters/2026-11-29/comic.png",
    "reader": "letters/2026-11-29/reader.html",
    "fleet": "letters/2026-11-29/fleet.json"
+  },
+  {
+   "date": "2026-11-30",
+   "pdf": "letters/2026-11-30/letter.pdf",
+   "pages": 18,
+   "page_images": [
+    "letters/2026-11-30/pg-01.png",
+    "letters/2026-11-30/pg-02.png",
+    "letters/2026-11-30/pg-03.png",
+    "letters/2026-11-30/pg-04.png",
+    "letters/2026-11-30/pg-05.png",
+    "letters/2026-11-30/pg-06.png",
+    "letters/2026-11-30/pg-07.png",
+    "letters/2026-11-30/pg-08.png",
+    "letters/2026-11-30/pg-09.png",
+    "letters/2026-11-30/pg-10.png",
+    "letters/2026-11-30/pg-11.png",
+    "letters/2026-11-30/pg-12.png",
+    "letters/2026-11-30/pg-13.png",
+    "letters/2026-11-30/pg-14.png",
+    "letters/2026-11-30/pg-15.png",
+    "letters/2026-11-30/pg-16.png",
+    "letters/2026-11-30/pg-17.png",
+    "letters/2026-11-30/pg-18.png"
+   ],
+   "comic": "letters/2026-11-30/comic.png",
+   "reader": "letters/2026-11-30/reader.html",
+   "fleet": "letters/2026-11-30/fleet.json"
   }
  ]
 }

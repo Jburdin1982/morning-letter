@@ -22,3 +22,4 @@
 - 2026-11-27: Money/coins ("Trade instead of grab."); Grog finds a coin ("?"), wears it as a necklace, "GROG SHINY!"; Friday before dawn the tribe lines up for more; Bonk: "They camped all night for more shiny." / Grog: "GROG FIRST IN LINE!".
 - 2026-11-28: The abacus ("Count your trade goods!"); Grog finds it ("?"), uses it as a back scratcher on market day, "AHHH. GROG SCRATCH!"; Glim: "Things counted: zero." / Grog: "Itches counted: also zero!".
 - 2026-11-29: The weathervane ("Know when storms come!"); Grog finds it ("?"), thinks the rooster is a bird and cooks it for "SUNDAY LEFTOVER!"; the storm hits: Glim: "Storm warning: missed." / Grog: "Bird a little crunchy.".
+- 2026-11-30: The broom ("A clean cave!"); Grog finds it ("?") at a frozen pond and sweeps a rolling rock across the ice, "SWEEP! SWEEP! ROCK GO FAR!"; Bonk: "He invented a sport." / Glim: "One nobody will understand.".

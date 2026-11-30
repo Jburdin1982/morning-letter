@@ -115,7 +115,7 @@ body.append('<h2>From the Nation</h2>'); body.extend(SEC(part('world.txt','NATIO
 body.append('<h2>From Abroad</h2>'); body.extend(SEC(part('world.txt','ABROAD')))
 body.append(raw('markets.html').split('<!-- LOG')[0])
 body.append('<h2>On the Field</h2>'); body.extend(SEC(part('sports.txt','ON THE FIELD')))
-body.append('<h2>Afield &amp; Afloat</h2><p class="note" style="break-after:avoid;page-break-after:avoid">Ratings are rule-of-thumb estimates from the forecast, the rut calendar and the sun, not measurements of animal or fish behavior.</p>')
+body.append('<h2>Afield &amp; Afloat</h2><p class="note">Ratings are rule-of-thumb estimates from the forecast, the rut calendar and the sun, not measurements of animal or fish behavior.</p>')
 body.extend(SEC(open(SD+'afield.txt').read()))
 body.append('<h3>In season now, and what is next (zones 3, 4, 6 and 8)</h3>')
 body.append(ZONE)
