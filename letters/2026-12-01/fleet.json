@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-01",
+ "size": 10,
+ "grid": [
+  "BCEESHDKNM",
+  "RUJNOEUIMG",
+  "AAEILWSNBA",
+  "ZJIPATJDKG",
+  "EOAHCMALFF",
+  "NADNEUCEUR",
+  "UFWNOAMLAG",
+  "MAMIABLEEG",
+  "HCKIGABMTN",
+  "GSPENSIVEF"
+ ],
+ "ships": [
+  {
+   "word": "AMIABLE",
+   "hint": "Friendly, good-natured and pleasant to be around",
+   "r": 7,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "BRAZEN",
+   "hint": "Bold and shameless, without any embarrassment",
+   "r": 0,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "KINDLE",
+   "hint": "To set a fire going; also, to stir up a feeling",
+   "r": 0,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "PENSIVE",
+   "hint": "Quietly lost in thought, often with a touch of sadness",
+   "r": 9,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "SOLACE",
+   "hint": "Comfort or relief in a time of sorrow",
+   "r": 0,
+   "c": 4,
+   "dir": "D"
+  }
+ ]
+}
