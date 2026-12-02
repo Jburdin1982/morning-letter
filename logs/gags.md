@@ -24,3 +24,4 @@
 - 2026-11-29: The weathervane ("Know when storms come!"); Grog finds it ("?"), thinks the rooster is a bird and cooks it for "SUNDAY LEFTOVER!"; the storm hits: Glim: "Storm warning: missed." / Grog: "Bird a little crunchy.".
 - 2026-11-30: The broom ("A clean cave!"); Grog finds it ("?") at a frozen pond and sweeps a rolling rock across the ice, "SWEEP! SWEEP! ROCK GO FAR!"; Bonk: "He invented a sport." / Glim: "One nobody will understand.".
 - 2026-12-01: The bell ("Ring it when danger comes!"); Grog finds it ("?"), jingles it all night, "JINGLE! JINGLE! GROG SING!"; Glim: "Danger warnings: zero." / Bonk: "But it does feel festive.".
+- 2026-12-02: The hourglass ("Now they can measure time!"); Grog finds it ("?"), flips it all day, "FLIP! ...FLIP!"; at sunset Glim: "He spent the whole day watching time go by." / Grog: "GROG VERY BUSY!".

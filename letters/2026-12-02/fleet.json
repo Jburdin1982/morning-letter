@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-02",
+ "size": 10,
+ "grid": [
+  "TWBRTFUBAC",
+  "HARNOGBAUA",
+  "RCCWCBSLLN",
+  "IDRIGLTMGT",
+  "FIDLOIGYJE",
+  "TMCSMOEABR",
+  "BLTMEUOSHG",
+  "UMISCHIEFA",
+  "AWULUEMNBI",
+  "BEWILDERBO"
+ ],
+ "ships": [
+  {
+   "word": "BALMY",
+   "hint": "Pleasantly mild and warm, said of the weather or the air",
+   "r": 0,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "BEWILDER",
+   "hint": "To confuse someone completely, so they don't know what to think",
+   "r": 9,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "CANTER",
+   "hint": "A horse's easy, rolling pace, quicker than a trot but slower than a gallop",
+   "r": 0,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "MISCHIEF",
+   "hint": "Playful naughtiness that causes small trouble but no real harm",
+   "r": 7,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "THRIFT",
+   "hint": "Careful use of money and goods so that nothing is wasted",
+   "r": 0,
+   "c": 0,
+   "dir": "D"
+  }
+ ]
+}
