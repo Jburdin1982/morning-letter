@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-04",
+ "size": 10,
+ "grid": [
+  "EDGRUDOLET",
+  "KCBUNATMUO",
+  "PRRGMISUOD",
+  "DJEGCNUCPJ",
+  "WELEITISEF",
+  "JFODJYFARK",
+  "RGRIBWESIF",
+  "WISTFULELE",
+  "WSHCECRJFT",
+  "SKJUBILANT"
+ ],
+ "ships": [
+  {
+   "word": "DAINTY",
+   "hint": "Small, delicate and pretty",
+   "r": 0,
+   "c": 5,
+   "dir": "D"
+  },
+  {
+   "word": "JUBILANT",
+   "hint": "Overflowing with joy, as after a big win",
+   "r": 9,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "PERIL",
+   "hint": "Serious danger",
+   "r": 3,
+   "c": 8,
+   "dir": "D"
+  },
+  {
+   "word": "RUGGED",
+   "hint": "Rough and uneven, or tough and built to last",
+   "r": 0,
+   "c": 3,
+   "dir": "D"
+  },
+  {
+   "word": "WISTFUL",
+   "hint": "Quietly longing for something past or out of reach",
+   "r": 7,
+   "c": 0,
+   "dir": "A"
+  }
+ ]
+}
