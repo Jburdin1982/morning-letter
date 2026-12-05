@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-05",
+ "size": 10,
+ "grid": [
+  "TJGALLANTG",
+  "RNAIAESTRF",
+  "AAMAGAREWG",
+  "MBETRUFMFT",
+  "BMGBUOGAGT",
+  "LANLFMROIH",
+  "EEGLFKSFOR",
+  "FBCNARTLSI",
+  "FRAGMENTWV",
+  "MJTIBFUBNE"
+ ],
+ "ships": [
+  {
+   "word": "FRAGMENT",
+   "hint": "A small piece broken off from something larger",
+   "r": 8,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "GALLANT",
+   "hint": "Brave, and polite and courteous, especially in a noble way",
+   "r": 0,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "GRUFF",
+   "hint": "Rough and unfriendly in voice or manner",
+   "r": 2,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "RAMBLE",
+   "hint": "To wander about, or to talk on and on without a clear point",
+   "r": 1,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "THRIVE",
+   "hint": "To grow strongly and do well",
+   "r": 4,
+   "c": 9,
+   "dir": "D"
+  }
+ ]
+}

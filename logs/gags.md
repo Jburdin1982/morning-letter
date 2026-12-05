@@ -27,3 +27,5 @@
 - 2026-12-02: The hourglass ("Now they can measure time!"); Grog finds it ("?"), flips it all day, "FLIP! ...FLIP!"; at sunset Glim: "He spent the whole day watching time go by." / Grog: "GROG VERY BUSY!".
 - 2026-12-03: The canoe ("Cross the river, meet other tribes!"); Grog finds it in the rain ("?"); it fills with rainwater and he bathes in it, "AHHH. GROG BATH!"; next morning Glim: "Rivers crossed: zero." / Bonk: "But he is finally clean.".
 - 2026-12-04: The drum ("Send signals to faraway tribes!"); Grog finds it ("?"), leads a "BOOM! BOOM! GROG PARADE!" (Christmas parade night); across the valley a tribe drums back: Bonk: "Look! A faraway tribe is answering!" / Glim: "They are asking him to stop.".
+
+- 2026-12-05: The rope ("Haul stones, build great walls!"); Grog finds it ("?"), skips rope Saturday morning, "ONE! TWO! THREE! FOUR! ...ONE!"; Glim: "Stones hauled: zero." / Bonk: "But now he can count to four!".
