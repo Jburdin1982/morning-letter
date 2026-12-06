@@ -29,3 +29,4 @@
 - 2026-12-04: The drum ("Send signals to faraway tribes!"); Grog finds it ("?"), leads a "BOOM! BOOM! GROG PARADE!" (Christmas parade night); across the valley a tribe drums back: Bonk: "Look! A faraway tribe is answering!" / Glim: "They are asking him to stop.".
 
 - 2026-12-05: The rope ("Haul stones, build great walls!"); Grog finds it ("?"), skips rope Saturday morning, "ONE! TWO! THREE! FOUR! ...ONE!"; Glim: "Stones hauled: zero." / Bonk: "But now he can count to four!".
+- 2026-12-06: The kite ("Study the wind, predict the weather!"); Grog finds it ("?"); the cold front arrives and lifts him off, "WHEEEE!"; Grog a speck in the sky: Glim: "Well, he is studying the wind." / Bonk: "Up close.".

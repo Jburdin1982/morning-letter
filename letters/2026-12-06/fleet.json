@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-06",
+ "size": 10,
+ "grid": [
+  "GCQOHJURSM",
+  "RKUBPKAEOO",
+  "LAADJNLUOM",
+  "KJIKEEOATD",
+  "GMNRTFOSHW",
+  "JKTHHTFHEW",
+  "EWWDREERFC",
+  "CKIGLIMMER",
+  "OTRIDFPOSH",
+  "ISAUNTERKG"
+ ],
+ "ships": [
+  {
+   "word": "ALOOF",
+   "hint": "Cool and distant toward other people; keeping to oneself",
+   "r": 1,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "GLIMMER",
+   "hint": "A faint, wavering light, or a small trace of something (as in a ___ of hope)",
+   "r": 7,
+   "c": 3,
+   "dir": "A"
+  },
+  {
+   "word": "QUAINT",
+   "hint": "Charming in an old-fashioned way",
+   "r": 0,
+   "c": 2,
+   "dir": "D"
+  },
+  {
+   "word": "SAUNTER",
+   "hint": "To walk along in a slow, relaxed, unhurried way",
+   "r": 9,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "SOOTHE",
+   "hint": "To calm someone down, or to ease a pain or ache",
+   "r": 0,
+   "c": 8,
+   "dir": "D"
+  }
+ ]
+}
