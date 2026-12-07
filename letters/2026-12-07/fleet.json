@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-07",
+ "size": 10,
+ "grid": [
+  "UTFORTIFYM",
+  "NKCGSNIGKO",
+  "RJCNTMLYAR",
+  "UWUDGNAEHH",
+  "LKURSUMAAA",
+  "YNRMCAWRCG",
+  "PRDEFHWNDG",
+  "CNCDNWPJUL",
+  "WATCHFULTE",
+  "OGRWCKWMJW"
+ ],
+ "ships": [
+  {
+   "word": "FORTIFY",
+   "hint": "To make stronger, especially against attack",
+   "r": 0,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "HAGGLE",
+   "hint": "To argue back and forth over a price",
+   "r": 3,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "UNRULY",
+   "hint": "Hard to control or keep in order",
+   "r": 0,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "WATCHFUL",
+   "hint": "Alert and paying close attention for possible trouble",
+   "r": 8,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "YEARN",
+   "hint": "To long for something deeply",
+   "r": 2,
+   "c": 7,
+   "dir": "D"
+  }
+ ]
+}

@@ -30,3 +30,4 @@
 
 - 2026-12-05: The rope ("Haul stones, build great walls!"); Grog finds it ("?"), skips rope Saturday morning, "ONE! TWO! THREE! FOUR! ...ONE!"; Glim: "Stones hauled: zero." / Bonk: "But now he can count to four!".
 - 2026-12-06: The kite ("Study the wind, predict the weather!"); Grog finds it ("?"); the cold front arrives and lifts him off, "WHEEEE!"; Grog a speck in the sky: Glim: "Well, he is studying the wind." / Bonk: "Up close.".
+- 2026-12-07: The blanket ("Warm nights all winter long!"); Grog finds it ("?"), ties it on as a cape atop a rock at night, "GROG... HERO!"; frosty dawn, 34 degrees, shivering: Glim: "Coldest morning of the week." / Grog: "HERO... CHILLY.".
