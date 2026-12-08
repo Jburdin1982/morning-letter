@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-08",
+ "size": 10,
+ "grid": [
+  "NBCCMRPDMA",
+  "ISMMUFSMAC",
+  "UTTNFWPSRU",
+  "HOPLFURKVK",
+  "KIFOLWDCEL",
+  "RCDAETMKLF",
+  "GRTPMCHPSS",
+  "NURTUREBPO",
+  "UTFKHMNIPA",
+  "TIRELESSWO"
+ ],
+ "ships": [
+  {
+   "word": "MARVEL",
+   "hint": "To be filled with wonder or amazement",
+   "r": 0,
+   "c": 8,
+   "dir": "D"
+  },
+  {
+   "word": "MUFFLE",
+   "hint": "To wrap or cover something so that its sound is softened",
+   "r": 0,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "NURTURE",
+   "hint": "To care for something and help it grow",
+   "r": 7,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "STOIC",
+   "hint": "Bearing pain or hardship calmly, without complaint",
+   "r": 1,
+   "c": 1,
+   "dir": "D"
+  },
+  {
+   "word": "TIRELESS",
+   "hint": "Working hard for a long time without ever seeming to wear out",
+   "r": 9,
+   "c": 0,
+   "dir": "A"
+  }
+ ]
+}
