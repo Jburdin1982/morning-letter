@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-09",
+ "size": 10,
+ "grid": [
+  "DACAREFREE",
+  "GJCDKFCHWC",
+  "HBFWRCWJSA",
+  "FHRKHLNHPK",
+  "ETOCCBIMRT",
+  "IMSWDEAFUW",
+  "SHTERNWTCE",
+  "TFYAEEAOES",
+  "YIACBRAUOH",
+  "TCSDEVOTED"
+ ],
+ "ships": [
+  {
+   "word": "CAREFREE",
+   "hint": "Without worries or troubles; light-hearted",
+   "r": 0,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "DEVOTED",
+   "hint": "Very loving and loyal to someone or something",
+   "r": 9,
+   "c": 3,
+   "dir": "A"
+  },
+  {
+   "word": "FEISTY",
+   "hint": "Lively, spirited and quick to stand up for oneself",
+   "r": 3,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "FROSTY",
+   "hint": "Cold enough for ice crystals on the grass; also, unfriendly in manner",
+   "r": 2,
+   "c": 2,
+   "dir": "D"
+  },
+  {
+   "word": "SPRUCE",
+   "hint": "Neat, trim and smart in appearance",
+   "r": 2,
+   "c": 8,
+   "dir": "D"
+  }
+ ]
+}
