@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-10",
+ "size": 10,
+ "grid": [
+  "CICLJDLPGW",
+  "DDVIBRANTU",
+  "VSUFMNOUCL",
+  "ATPDUSHTRP",
+  "CNDFBEENLR",
+  "AOPKPTFFOO",
+  "NNLDGFTSJM",
+  "TFFBFHYOJP",
+  "GDWAWRWRST",
+  "LGRUMBLECE"
+ ],
+ "ships": [
+  {
+   "word": "GRUMBLE",
+   "hint": "To complain in a low, unhappy mutter",
+   "r": 9,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "HEFTY",
+   "hint": "Large and heavy, taking some effort to lift",
+   "r": 3,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "PROMPT",
+   "hint": "Done at once, without delay; right on time",
+   "r": 3,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "VACANT",
+   "hint": "Empty; not lived in or used by anyone",
+   "r": 2,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "VIBRANT",
+   "hint": "Full of life and energy; bright and lively",
+   "r": 1,
+   "c": 2,
+   "dir": "A"
+  }
+ ]
+}
