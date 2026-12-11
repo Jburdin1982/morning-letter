@@ -49,6 +49,7 @@ table { border-collapse: collapse; width:100%; margin: 4pt 0 8pt; break-inside: 
 .ic { width: 15pt; height: 15pt; vertical-align: middle; }
 .dash { color:#8a6a35; }
 .alm { width:100%; } .alm td { border:none; border-bottom: 0.5pt dotted #b99d62; padding: 2pt 4pt; font-size: 10.4pt; text-align:left; } .alm td:nth-child(even){ text-align:right; font-weight:bold; }
+.mk { width: 99.6%; }
 .mk td, .mk th { border: 0.6pt solid #b99d62; padding: 2.5pt 5pt; font-size: 10pt; text-align:left; } .mk th { background:#efe3c3; font-weight: normal; font-variant: small-caps; } .mk td.n { text-align:right; }
 .picks { margin:2pt 0 6pt 1.2em; padding:0; text-align:left; } .picks li { margin-bottom:3pt; }
 .mk.zt td,.mk.zt th{font-size:8.8pt;padding:1.5pt 4pt;line-height:1.15}

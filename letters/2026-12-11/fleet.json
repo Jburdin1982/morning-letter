@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-11",
+ "size": 10,
+ "grid": [
+  "CUNNINGHGA",
+  "ETRDRGLEWF",
+  "KRRGBTBSNL",
+  "DGHVOWOARI",
+  "BLWIKDUUFM",
+  "SDBGNHNCES",
+  "DNHOOLTDCY",
+  "CLKRNEYKIU",
+  "EFJOWIOAGN",
+  "DGRACEFULW"
+ ],
+ "ships": [
+  {
+   "word": "BOUNTY",
+   "hint": "A generous supply, as of a good harvest; also a reward",
+   "r": 2,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "CUNNING",
+   "hint": "Clever at getting what one wants, often by tricks",
+   "r": 0,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "FLIMSY",
+   "hint": "Thin, weak and easily broken or torn",
+   "r": 1,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "GRACEFUL",
+   "hint": "Moving in a smooth, easy and pleasing way",
+   "r": 9,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "VIGOR",
+   "hint": "Strength, energy and good health",
+   "r": 3,
+   "c": 3,
+   "dir": "D"
+  }
+ ]
+}
