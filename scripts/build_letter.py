@@ -36,10 +36,10 @@ h1 { font-variant: small-caps; text-align:center; font-size: 32pt; font-weight: 
 .sub { text-align:center; font-style: italic; font-size: 10.6pt; margin: 2pt 0; color:#5a4526; }
 .date { text-align:center; font-variant: small-caps; letter-spacing:0.12em; font-size: 12pt; margin: 4pt 0 2pt; }
 .orn { text-align:center; color:#8a6a35; font-size: 13pt; margin: 2pt 0 8pt; }
-h2 { font-variant: small-caps; font-weight: normal; font-size: 16pt; text-align:center; letter-spacing: 0.06em; margin: 16pt 0 6pt; color:#4a3618; break-after: avoid; page-break-after: avoid; }
+h2 { font-variant: small-caps; font-weight: normal; font-size: 16pt; text-align:center; letter-spacing: 0.06em; margin: 12pt 0 5pt; color:#4a3618; break-after: avoid; page-break-after: avoid; }
 h2::before, h2::after { content:"\\2766"; color:#8a6a35; font-size: 11pt; margin: 0 0.6em; }
 h3 { font-size: 11.4pt; margin: 8pt 0 2pt; font-weight: bold; text-align:left; break-after: avoid; page-break-after: avoid; }
-p { margin: 0 0 6pt; orphans: 3; widows: 3; }
+p { margin: 0 0 6pt; orphans: 2; widows: 2; }
 .sal { margin-top: 6pt; }
 table { border-collapse: collapse; width:100%; margin: 4pt 0 8pt; break-inside: avoid; page-break-inside: avoid; }
 .wx th, .wx td { border: 0.6pt solid #b99d62; padding: 2.5pt 2pt; text-align:center; font-size: 9.4pt; }
@@ -116,7 +116,7 @@ body.append('<h2>From the Nation</h2>'); body.extend(SEC(part('world.txt','NATIO
 body.append('<h2>From Abroad</h2>'); body.extend(SEC(part('world.txt','ABROAD')))
 body.append(raw('markets.html').split('<!-- LOG')[0])
 body.append('<h2>On the Field</h2>'); body.extend(SEC(part('sports.txt','ON THE FIELD')))
-body.append('<h2>Afield &amp; Afloat</h2><p class="note">Ratings are rule-of-thumb estimates from the forecast, the rut calendar and the sun, not measurements of animal or fish behavior.</p>')
+body.append('<h2>Afield &amp; Afloat</h2><p class="note" style="break-after:avoid;page-break-after:avoid">Ratings are rule-of-thumb estimates from the forecast, the rut calendar and the sun, not measurements of animal or fish behavior.</p>')
 body.extend(SEC(open(SD+'afield.txt').read()))
 body.append('<h3>In season now, and what is next (zones 3, 4, 6 and 8)</h3>')
 body.append(ZONE)

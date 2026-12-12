@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-12",
+ "size": 10,
+ "grid": [
+  "CDEOMOWPSW",
+  "BPFKUTNSKH",
+  "FAEPDJIKBI",
+  "KRIIDLFEDM",
+  "KSBSLLTWMS",
+  "BCLOEOYGSY",
+  "TRAAAOIILF",
+  "NTREASUREM",
+  "TTFAKOSIKJ",
+  "SNUGGLEKGF"
+ ],
+ "ships": [
+  {
+   "word": "MUDDLE",
+   "hint": "To mix things up or confuse them; a state of confusion",
+   "r": 0,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "NIFTY",
+   "hint": "Clever, handy or neat; especially good of its kind",
+   "r": 1,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "SNUGGLE",
+   "hint": "To lie close and cozy against someone for warmth or comfort",
+   "r": 9,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "TREASURE",
+   "hint": "Something valued very highly; or, to value something dearly",
+   "r": 7,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "WHIMSY",
+   "hint": "Playful, fanciful humor or an odd, light-hearted notion",
+   "r": 0,
+   "c": 9,
+   "dir": "D"
+  }
+ ]
+}
