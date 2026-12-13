@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-13",
+ "size": 10,
+ "grid": [
+  "TRHWBOOSHU",
+  "OEONLADGDW",
+  "ACCMIKPNRN",
+  "SPPCTHFCEW",
+  "THENHDBUNH",
+  "YAOFELMPCJ",
+  "OKNSHJPCHN",
+  "LANTERNSUM",
+  "UDDWLCSCDC",
+  "STARGAZEKG"
+ ],
+ "ships": [
+  {
+   "word": "BLITHE",
+   "hint": "Cheerful and carefree, without a worry",
+   "r": 0,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "DRENCH",
+   "hint": "To soak completely, as a heavy rain does",
+   "r": 1,
+   "c": 8,
+   "dir": "D"
+  },
+  {
+   "word": "LANTERN",
+   "hint": "A portable lamp with a handle and a glass or paper case",
+   "r": 7,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "STARGAZE",
+   "hint": "To look up at the night sky for a long while",
+   "r": 9,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "TOASTY",
+   "hint": "Pleasantly warm and comfortable, as by a fire",
+   "r": 0,
+   "c": 0,
+   "dir": "D"
+  }
+ ]
+}
