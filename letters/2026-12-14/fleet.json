@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-14",
+ "size": 10,
+ "grid": [
+  "EFSCETRDTJ",
+  "MFLCWOKOGD",
+  "OTEPJAAUSN",
+  "RCUGPNCSWO",
+  "OJTNJSAEFA",
+  "SEHLMENFKW",
+  "EHKMFBKHHJ",
+  "STCONFIDEM",
+  "KASRPJGREG",
+  "KSTATTERED"
+ ],
+ "ships": [
+  {
+   "word": "CONFIDE",
+   "hint": "To tell a secret or private worry to someone you trust",
+   "r": 7,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "DOUSE",
+   "hint": "To drench with water, or to put out a flame that way",
+   "r": 0,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "MOROSE",
+   "hint": "Gloomy and bad-tempered, in a sulky mood",
+   "r": 1,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "SLEUTH",
+   "hint": "A detective; someone who hunts for clues",
+   "r": 0,
+   "c": 2,
+   "dir": "D"
+  },
+  {
+   "word": "TATTERED",
+   "hint": "Old and torn into ragged pieces, like a worn-out flag",
+   "r": 9,
+   "c": 2,
+   "dir": "A"
+  }
+ ]
+}
