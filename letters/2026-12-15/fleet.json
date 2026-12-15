@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-15",
+ "size": 10,
+ "grid": [
+  "CTAGLITTER",
+  "JIKGJNKAAJ",
+  "ODAORANFEW",
+  "PBBWKDRWGM",
+  "WIISGOJNTE",
+  "FTTNCRMHDD",
+  "EUSLANJBHD",
+  "NGJCFMBIFL",
+  "OBSTACLEME",
+  "KMNKURRTKI"
+ ],
+ "ships": [
+  {
+   "word": "ADORN",
+   "hint": "To decorate something so it looks more beautiful",
+   "r": 2,
+   "c": 5,
+   "dir": "D"
+  },
+  {
+   "word": "GLITTER",
+   "hint": "To shine with many tiny, bright flashes of light",
+   "r": 0,
+   "c": 3,
+   "dir": "A"
+  },
+  {
+   "word": "MEDDLE",
+   "hint": "To poke into other people's business when no one asked you to",
+   "r": 3,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "OBSTACLE",
+   "hint": "Something that stands in your way or keeps you from making progress",
+   "r": 8,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "TIDBIT",
+   "hint": "A small, tasty bite of food, or an interesting little piece of news",
+   "r": 0,
+   "c": 1,
+   "dir": "D"
+  }
+ ]
+}
