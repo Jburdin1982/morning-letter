@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-16",
+ "size": 10,
+ "grid": [
+  "FRJHNWPILG",
+  "LBDEPLETEE",
+  "UICBJPWOUL",
+  "SAAUSTERET",
+  "TGFGDKCUIL",
+  "EPWHKDJJFJ",
+  "RMKAFRWOAB",
+  "LAIVSEJLNN",
+  "WNEEAMULNT",
+  "ERRNHUHYIM"
+ ],
+ "ships": [
+  {
+   "word": "AUSTERE",
+   "hint": "Plain and severe, with no comforts or decoration",
+   "r": 3,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "DEPLETE",
+   "hint": "To use up a supply until little or none is left",
+   "r": 1,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "HAVEN",
+   "hint": "A safe place of shelter or rest",
+   "r": 5,
+   "c": 3,
+   "dir": "D"
+  },
+  {
+   "word": "JOLLY",
+   "hint": "Happy and cheerful in a lively, good-natured way",
+   "r": 5,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "LUSTER",
+   "hint": "A soft glow or shine on a surface",
+   "r": 1,
+   "c": 0,
+   "dir": "D"
+  }
+ ]
+}
