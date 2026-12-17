@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-17",
+ "size": 10,
+ "grid": [
+  "IOBTESJBWN",
+  "SRESOLVEFB",
+  "PSDIUPHFHI",
+  "OUSUEJNWJC",
+  "HUACDSRLJK",
+  "EPVUHAWNBE",
+  "AWOEKETHHR",
+  "RMRHSNPLAT",
+  "TSPSAMTRSC",
+  "HBKINDLING"
+ ],
+ "ships": [
+  {
+   "word": "BICKER",
+   "hint": "To argue over small, unimportant things",
+   "r": 1,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "HEARTH",
+   "hint": "The floor of a fireplace; by extension, home and family",
+   "r": 4,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "KINDLING",
+   "hint": "Small sticks and twigs used to get a fire started",
+   "r": 9,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "RESOLVE",
+   "hint": "Firm determination to do something; also, to settle a problem",
+   "r": 1,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "SAVOR",
+   "hint": "To enjoy a taste or a moment slowly and fully",
+   "r": 3,
+   "c": 2,
+   "dir": "D"
+  }
+ ]
+}
