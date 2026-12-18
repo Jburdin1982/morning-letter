@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-18",
+ "size": 10,
+ "grid": [
+  "PSPWWHPAMP",
+  "DOHOPEFULR",
+  "NAPBJSCJTC",
+  "EMUMMDLRUR",
+  "SSLTEKTSNE",
+  "THRBRSHECL",
+  "LCBNRFIBOE",
+  "ELPGYGMUCN",
+  "ASRKNOCDLT",
+  "BTWINKLEFC"
+ ],
+ "ships": [
+  {
+   "word": "HOPEFUL",
+   "hint": "Expecting or wishing that good things will come",
+   "r": 1,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "MERRY",
+   "hint": "Cheerful and full of fun, especially at a celebration",
+   "r": 3,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "NESTLE",
+   "hint": "To settle snugly and comfortably into a sheltered spot",
+   "r": 2,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "RELENT",
+   "hint": "To give in or soften after refusing at first",
+   "r": 3,
+   "c": 9,
+   "dir": "D"
+  },
+  {
+   "word": "TWINKLE",
+   "hint": "To shine with a soft, flickering light, as stars do",
+   "r": 9,
+   "c": 1,
+   "dir": "A"
+  }
+ ]
+}
