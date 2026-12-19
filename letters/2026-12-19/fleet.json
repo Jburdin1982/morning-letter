@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-19",
+ "size": 10,
+ "grid": [
+  "NGLEEFULTA",
+  "IPTDMOIRKN",
+  "MIKEEPSAKE",
+  "IPADNKPGOI",
+  "NLHRDUSRTO",
+  "GWWGMKCHRP",
+  "LORRJTAWIW",
+  "EGEISORPFS",
+  "IEDHDMCHLP",
+  "AHAPNMEWEW"
+ ],
+ "ships": [
+  {
+   "word": "GLEEFUL",
+   "hint": "Bubbling over with happy delight",
+   "r": 0,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "KEEPSAKE",
+   "hint": "A small object kept in memory of a person or event",
+   "r": 2,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "MINGLE",
+   "hint": "To move about and chat with others at a gathering",
+   "r": 2,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "SCARCE",
+   "hint": "In short supply; hard to come by",
+   "r": 4,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "TRIFLE",
+   "hint": "Something of little value or importance (also a layered dessert)",
+   "r": 4,
+   "c": 8,
+   "dir": "D"
+  }
+ ]
+}
