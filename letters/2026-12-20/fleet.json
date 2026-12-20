@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-20",
+ "size": 10,
+ "grid": [
+  "SOLSTICEKG",
+  "FDLHUPTBOD",
+  "DNBRADBMRB",
+  "ENRJMHRNUL",
+  "VJNOBPAEPN",
+  "OUPCLIWOWK",
+  "UCEIEBNERB",
+  "TBTJHNYHMT",
+  "GMSURRDTRE",
+  "YULETIDEJP"
+ ],
+ "ships": [
+  {
+   "word": "AMBLE",
+   "hint": "To walk at a slow, easy, unhurried pace",
+   "r": 2,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "BRAWNY",
+   "hint": "Strong and muscular",
+   "r": 2,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "DEVOUT",
+   "hint": "Deeply religious, or sincerely devoted to something",
+   "r": 2,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "SOLSTICE",
+   "hint": "The day of the year with the shortest (or longest) stretch of daylight",
+   "r": 0,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "YULETIDE",
+   "hint": "An old name for the Christmas season",
+   "r": 9,
+   "c": 0,
+   "dir": "A"
+  }
+ ]
+}
