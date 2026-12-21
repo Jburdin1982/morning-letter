@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-21",
+ "size": 10,
+ "grid": [
+  "BLDMFHFRRV",
+  "EPWGNICERI",
+  "AJKHICTNKG",
+  "CKWFODUEGI",
+  "ODJDNNDWPL",
+  "NPPKECDNAB",
+  "GSDORMANTC",
+  "DGCFEBSKDM",
+  "LUMINOUSJS",
+  "CFBPGESLOL"
+ ],
+ "ships": [
+  {
+   "word": "BEACON",
+   "hint": "A light or fire set up high as a signal or guide",
+   "r": 0,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "DORMANT",
+   "hint": "Alive but resting and inactive for a time, like a bulb in winter",
+   "r": 6,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "LUMINOUS",
+   "hint": "Giving off light; shining or glowing brightly",
+   "r": 8,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "RENEW",
+   "hint": "To make fresh again, or to begin again after a pause",
+   "r": 0,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "VIGIL",
+   "hint": "A time of staying awake to keep watch, often through the night",
+   "r": 0,
+   "c": 9,
+   "dir": "D"
+  }
+ ]
+}
