@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-22",
+ "size": 10,
+ "grid": [
+  "TENACITYBC",
+  "TOFBPCCUNU",
+  "GAFSBNHCBU",
+  "HFDBUCAWTI",
+  "TOWPRUSUFO",
+  "RTTBLNTAEC",
+  "UEUWYJYABB",
+  "DUINPMUBPO",
+  "GRLENIENTD",
+  "ECKIFOKSWM"
+ ],
+ "ships": [
+  {
+   "word": "BURLY",
+   "hint": "Big, strong and heavily built",
+   "r": 2,
+   "c": 4,
+   "dir": "D"
+  },
+  {
+   "word": "HASTY",
+   "hint": "Done in too much of a hurry",
+   "r": 2,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "LENIENT",
+   "hint": "Mild in punishing or judging; not strict",
+   "r": 8,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "TENACITY",
+   "hint": "The quality of holding on and refusing to give up",
+   "r": 0,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "TRUDGE",
+   "hint": "To walk slowly and heavily, as through mud or snow",
+   "r": 4,
+   "c": 0,
+   "dir": "D"
+  }
+ ]
+}

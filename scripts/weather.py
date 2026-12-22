@@ -78,6 +78,11 @@ def nws():
             hours.append({"hour": int(t[11:13]), "temp": p["temperature"],
                           "rain": (p.get("probabilityOfPrecipitation") or {}).get("value"),
                           "cloud": p.get("shortForecast"), "wind": None})
+    dmax = {}
+    for p in hrs:
+        v = (p.get("probabilityOfPrecipitation") or {}).get("value")
+        if v is not None:
+            dmax[p["startTime"][:10]] = max(v, dmax.get(p["startTime"][:10], 0))
     days = []
     fper = get(pt["forecast"])["properties"]["periods"]
     lows = {}
@@ -88,7 +93,7 @@ def nws():
         if p["isDaytime"]:
             dt = p["startTime"][:10]
             days.append({"date": dt, "high": p["temperature"], "low": lows.get(dt),
-                         "rain": (p.get("probabilityOfPrecipitation") or {}).get("value"),
+                         "rain": dmax.get(dt, (p.get("probabilityOfPrecipitation") or {}).get("value")),
                          "code": None})
     return {"source": "NWS", "date": today, "hours": hours, "days": days, "periods": per}
 

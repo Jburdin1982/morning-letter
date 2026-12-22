@@ -30,7 +30,7 @@ grid += '<tr><td class="l">Rain, day</td>'+''.join(f"<td>{pct(d['rain'])}</td>" 
 css = '''
 @page { size: 8.5in 11in; margin: 0.7in 0.8in; }
 html { background: transparent; }
-body { font-family: "Latin Modern Roman","LM Roman 10",serif; font-size: 10.9pt; line-height: 1.32; color:#2b2118; margin:0; text-align: justify; hyphens: auto; }
+body { font-family: "Latin Modern Roman","LM Roman 10",serif; font-size: 10.6pt; line-height: 1.31; color:#2b2118; margin:0; text-align: justify; hyphens: auto; }
 .frame { position: fixed; top:-0.38in; left:-0.45in; right:-0.45in; bottom:-0.38in; border: 1.6pt solid #8a6a35; outline: 0.6pt solid #8a6a35; outline-offset: -5pt; z-index:-1; }
 h1 { font-variant: small-caps; text-align:center; font-size: 32pt; font-weight: normal; letter-spacing: 0.04em; margin: 0; color:#4a3618; }
 .sub { text-align:center; font-style: italic; font-size: 10.6pt; margin: 2pt 0; color:#5a4526; }
@@ -53,7 +53,7 @@ table { border-collapse: collapse; width:100%; margin: 4pt 0 8pt; break-inside: 
 .mk td, .mk th { border: 0.6pt solid #b99d62; padding: 2.5pt 5pt; font-size: 10pt; text-align:left; } .mk th { background:#efe3c3; font-weight: normal; font-variant: small-caps; } .mk td.n { text-align:right; }
 .picks { margin:2pt 0 6pt 1.2em; padding:0; text-align:left; } .picks li { margin-bottom:3pt; }
 .mk.zt td,.mk.zt th{font-size:8.8pt;padding:1.5pt 4pt;line-height:1.15}
-.mk.split{break-inside:auto;page-break-inside:auto} .mk.split tr{break-inside:avoid}
+.mk.split{break-inside:auto;page-break-inside:auto} .mk.split tr{break-inside:avoid} .mk.split td,.mk.split th{padding-top:1.4pt;padding-bottom:1.4pt}
 .note { font-size: 9.6pt; font-style: italic; color:#5a4526; }
 .ps { font-style: italic; }
 .sign { margin-top: 6pt; margin-bottom:0; text-align:left; }
