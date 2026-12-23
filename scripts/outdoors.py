@@ -25,6 +25,43 @@ def get(url, tries=3):
                 time.sleep(4 * (i + 1)); continue
             raise
 
+def nws_hourly(date):
+    """Backup when Open-Meteo refuses: National Weather Service grid forecast (temperature, wind, sky, rain chance)
+    plus Jonesboro airport (KJBR) observations for hours already past. NWS gives no pressure forecast, so
+    future pressure stays None and the pressure rules simply do not score."""
+    import re
+    p = get("https://api.weather.gov/points/%s,%s" % (LAT, LON))["properties"]
+    g = get(p["forecastGridData"])["properties"]
+    day0 = date - dt.timedelta(days=1)
+    start = dt.datetime.combine(day0, dt.time(0), TZ)
+    hrs = [start + dt.timedelta(hours=i) for i in range(72)]
+    def series(key, f):
+        m = {}
+        for v in g[key]["values"]:
+            t, dur = v["validTime"].split("/")
+            x = re.match(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?)?", dur)
+            n = int(x.group(1) or 0) * 24 + int(x.group(2) or 0)
+            t0 = dt.datetime.fromisoformat(t)
+            for i in range(n):
+                if v["value"] is not None: m[(t0 + dt.timedelta(hours=i)).timestamp()] = f(v["value"])
+        return [m.get(h.timestamp()) for h in hrs]
+    h = {"time": [x.strftime("%Y-%m-%dT%H:00") for x in hrs],
+         "temperature_2m": series("temperature", lambda c: c * 9 / 5 + 32),
+         "wind_speed_10m": series("windSpeed", lambda k: k * 0.621371),
+         "cloud_cover": series("skyCover", float),
+         "precipitation_probability": series("probabilityOfPrecipitation", float),
+         "pressure_msl": [None] * len(hrs)}
+    obs = get("https://api.weather.gov/stations/KJBR/observations?limit=250")["features"]
+    obs = [(dt.datetime.fromisoformat(o["properties"]["timestamp"]), o["properties"]) for o in obs]
+    for i, x in enumerate(hrs):
+        for key, f, src in (("pressure_msl", lambda v: v / 100, "seaLevelPressure"),
+                            ("temperature_2m", lambda c: c * 9 / 5 + 32, "temperature")):
+            if h[key][i] is not None: continue
+            near = [(abs((t - x).total_seconds()), q[src]["value"]) for t, q in obs
+                    if q[src]["value"] is not None and abs((t - x).total_seconds()) <= (9000 if key == "pressure_msl" and x > obs[0][0] else 2700)]
+            if near: h[key][i] = f(min(near)[1])
+    return h
+
 def band(score):
     return RATING[0 if score <= 0 else 1 if score <= 2 else 2 if score <= 4 else 3]
 
@@ -55,7 +92,7 @@ def main():
                 h = get(host + q)["hourly"]; break
             except Exception as e:
                 err = e
-        if h is None: raise err
+        if h is None: h = nws_hourly(date); out['source'] = 'NWS'
     except Exception as e:
         out["error"] = "weather unavailable: %s" % e
         out["deer"] = {"rating": None, "rut_phase": phase}

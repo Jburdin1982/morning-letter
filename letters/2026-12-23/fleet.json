@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-23",
+ "size": 10,
+ "grid": [
+  "TIMELESSMR",
+  "OUOFBHUULI",
+  "UDTJLTCETW",
+  "SAOOIMDLDH",
+  "BSLSPHLSRP",
+  "EUETCAWKOA",
+  "LDOLLALFLU",
+  "LMPEMPMALT",
+  "OBMSFJDHKE",
+  "WTUSCAMPER"
+ ],
+ "ships": [
+  {
+   "word": "BELLOW",
+   "hint": "To shout in a deep, loud voice, like a bull",
+   "r": 4,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "DROLL",
+   "hint": "Funny in an odd, dry sort of way",
+   "r": 3,
+   "c": 8,
+   "dir": "D"
+  },
+  {
+   "word": "JOSTLE",
+   "hint": "To bump and push against others, as in a crowd",
+   "r": 2,
+   "c": 3,
+   "dir": "D"
+  },
+  {
+   "word": "SCAMPER",
+   "hint": "To run off with quick, light, playful steps",
+   "r": 9,
+   "c": 3,
+   "dir": "A"
+  },
+  {
+   "word": "TIMELESS",
+   "hint": "Never going out of date; not changed by the passing years",
+   "r": 0,
+   "c": 0,
+   "dir": "A"
+  }
+ ]
+}

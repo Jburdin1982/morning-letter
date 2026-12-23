@@ -42,6 +42,7 @@ h3 { font-size: 11.4pt; margin: 8pt 0 2pt; font-weight: bold; text-align:left; b
 p { margin: 0 0 6pt; orphans: 2; widows: 2; }
 .sal { margin-top: 6pt; }
 table { border-collapse: collapse; width:100%; margin: 4pt 0 8pt; break-inside: avoid; page-break-inside: avoid; }
+.wx { width: 99.6%; }
 .wx th, .wx td { border: 0.6pt solid #b99d62; padding: 2.5pt 2pt; text-align:center; font-size: 9.4pt; }
 .wx th { background:#efe3c3; font-weight: normal; font-variant: small-caps; letter-spacing:0.04em; }
 .wx td.l { text-align:left; font-variant: small-caps; background:#f3e9cd; white-space:nowrap; }
@@ -134,7 +135,7 @@ import os, json as _json
 fleet = _json.load(open('fleet.json')) if os.path.exists('fleet.json') else None
 def fleet_svg(d):
     n=d['size']; cs=30; lab=18; W=lab+n*cs; H=lab+n*cs
-    o=[f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:inherit">']
+    o=[f'<svg viewBox="0 0 {W+1} {H+1}" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:inherit">']
     for c in range(n): o.append(f'<text x="{lab+c*cs+cs/2}" y="12" text-anchor="middle" font-size="10" fill="#8a6a35">{chr(65+c)}</text>')
     for r in range(n):
         o.append(f'<text x="{lab/2}" y="{lab+r*cs+cs/2+4}" text-anchor="middle" font-size="10" fill="#4a3618">{r+1}</text>')
