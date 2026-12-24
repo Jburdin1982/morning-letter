@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-24",
+ "size": 10,
+ "grid": [
+  "HBITREMBLE",
+  "UHNNNBREJN",
+  "MTSPNLSDOW",
+  "DDLCFRTSEA",
+  "RPOTSORWOS",
+  "UHFWTWOKEW",
+  "MHTWCGLGKF",
+  "UWYHABLTIO",
+  "CSDWCGTLOR",
+  "IREJOICEMW"
+ ],
+ "ships": [
+  {
+   "word": "HUMDRUM",
+   "hint": "Dull and lacking variety; the same every day",
+   "r": 0,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "LOFTY",
+   "hint": "Very high; or noble in character",
+   "r": 3,
+   "c": 2,
+   "dir": "D"
+  },
+  {
+   "word": "REJOICE",
+   "hint": "To feel or show great happiness",
+   "r": 9,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "STROLL",
+   "hint": "To walk in a slow, relaxed way",
+   "r": 2,
+   "c": 6,
+   "dir": "D"
+  },
+  {
+   "word": "TREMBLE",
+   "hint": "To shake slightly, as from cold, fear or excitement",
+   "r": 0,
+   "c": 3,
+   "dir": "A"
+  }
+ ]
+}
