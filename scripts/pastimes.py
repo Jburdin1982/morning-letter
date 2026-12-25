@@ -6,7 +6,7 @@ def mate_in_one(b):
         b.push(m); ok = b.is_checkmate(); b.pop()
         if ok: return True
     return False
-def forces_mate2(b, m):
+def forces_mate2(b, m, need=2):
     b.push(m)
     if b.is_checkmate() or b.is_stalemate() or not list(b.legal_moves): b.pop(); return False
     reps = 0
@@ -14,7 +14,7 @@ def forces_mate2(b, m):
         b.push(r)
         if not mate_in_one(b): b.pop(); b.pop(); return False
         b.pop(); reps += 1
-    b.pop(); return reps >= 2
+    b.pop(); return reps >= need
 def chess_problem():
     while True:
         b = chess.Board(None); sq = list(chess.SQUARES); rnd.shuffle(sq); it = iter(sq)
@@ -29,12 +29,15 @@ def chess_problem():
         b.turn = chess.WHITE
         if not b.is_valid() or b.is_check() or b.is_game_over(): continue
         if mate_in_one(b): continue
-        keys = [m for m in b.legal_moves if forces_mate2(b, m)]
+        # need=1 so a forcing move with a single reply still counts as a second solution
+        keys = [m for m in b.legal_moves if forces_mate2(b, m, 1)]
         if len(keys) != 1: continue
         k = keys[0]
+        if not forces_mate2(b, k): continue
         if b.is_capture(k) or b.gives_check(k) or b.piece_at(k.from_square).piece_type == chess.KING: continue
         return b, k
 b, key = chess_problem()
+print('FEN', b.fen(), file=sys.stderr)
 san = b.san(key)
 G = {'K':('♔','♚'),'Q':('♕','♛'),'R':('♖','♜'),'B':('♗','♝'),'N':('♘','♞'),'P':('♙','♟')}
 cells = []

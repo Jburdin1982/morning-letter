@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-25",
+ "size": 10,
+ "grid": [
+  "MJJGBNEBHL",
+  "ENBLKSEEUO",
+  "SDOERORSWJ",
+  "TLAATLATUU",
+  "EHTMGPGOWU",
+  "EMRNCOLWFH",
+  "MFEGPUAUGB",
+  "JITIDINGSD",
+  "USCKBRUKFE",
+  "EAGOODWILL"
+ ],
+ "ships": [
+  {
+   "word": "BESTOW",
+   "hint": "To give something as a gift or an honor",
+   "r": 0,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "ESTEEM",
+   "hint": "Respect and high regard for a person",
+   "r": 1,
+   "c": 0,
+   "dir": "D"
+  },
+  {
+   "word": "GLEAM",
+   "hint": "To shine softly, as polished brass does",
+   "r": 0,
+   "c": 3,
+   "dir": "D"
+  },
+  {
+   "word": "GOODWILL",
+   "hint": "A kindly, friendly feeling toward others",
+   "r": 9,
+   "c": 2,
+   "dir": "A"
+  },
+  {
+   "word": "TIDINGS",
+   "hint": "News or information, in an old-fashioned word",
+   "r": 7,
+   "c": 2,
+   "dir": "A"
+  }
+ ]
+}
