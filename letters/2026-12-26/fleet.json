@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-26",
+ "size": 10,
+ "grid": [
+  "LEISUREKID",
+  "SULUEADGCS",
+  "LWSSUKGHOW",
+  "WETPRRCOUE",
+  "UFOAOSGATR",
+  "WIUDPGPRCV",
+  "BJTCWDTDME",
+  "AWUOBJRMBD",
+  "ISALVAGEDW",
+  "WBWAGCWWOR"
+ ],
+ "ships": [
+  {
+   "word": "HOARD",
+   "hint": "To pile up a supply and keep it hidden",
+   "r": 2,
+   "c": 7,
+   "dir": "D"
+  },
+  {
+   "word": "LEISURE",
+   "hint": "Free time, when no work has to be done",
+   "r": 0,
+   "c": 0,
+   "dir": "A"
+  },
+  {
+   "word": "SALVAGE",
+   "hint": "To save something useful from what was broken or thrown away",
+   "r": 8,
+   "c": 1,
+   "dir": "A"
+  },
+  {
+   "word": "STOUT",
+   "hint": "Strong and thickly built",
+   "r": 2,
+   "c": 2,
+   "dir": "D"
+  },
+  {
+   "word": "SWERVE",
+   "hint": "To turn aside suddenly, as a driver does to miss a deer",
+   "r": 1,
+   "c": 9,
+   "dir": "D"
+  }
+ ]
+}

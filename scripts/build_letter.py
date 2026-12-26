@@ -57,6 +57,7 @@ table { border-collapse: collapse; width:100%; margin: 4pt 0 8pt; break-inside: 
 .mk.split{break-inside:auto;page-break-inside:auto} .mk.split tr{break-inside:avoid} .mk.split td,.mk.split th{padding-top:1.4pt;padding-bottom:1.4pt}
 .note { font-size: 9.6pt; font-style: italic; color:#5a4526; }
 .ps { font-style: italic; }
+.verse { display:grid; grid-template-columns:1fr 1fr; padding-left:34pt; text-align:left; } .verse p { margin:0 0 8pt; } .verse p:first-child { grid-column:1 / 3; margin-left:1.9in; }
 .sign { margin-top: 6pt; margin-bottom:0; text-align:left; }
 .foot { text-align:center; font-size: 8.8pt; color:#6b5a3c; margin-top: 4pt; margin-bottom:0; font-style: italic; }
 .page { break-before: page; page-break-before: always; }
@@ -191,7 +192,7 @@ table{border-collapse:collapse;width:100%}
 .mk th{background:#efe3c3;font-weight:normal;font-variant:small-caps}
 .picks{margin:4px 0 12px 1.2em;padding:0} .picks li{margin-bottom:8px}
 .note{font-size:.85rem;font-style:italic;color:#5a4526}
-.ps{font-style:italic}.sign{margin-top:16px}
+.ps{font-style:italic}.verse{padding-left:1.2em}.sign{margin-top:16px}
 .foot{text-align:center;font-size:.8rem;color:#6b5a3c;font-style:italic;margin-top:18px}
 .two{display:block} .two>div{margin-bottom:12px}
 .board{text-align:center}.board svg{width:100%;max-width:340px;height:auto}
